@@ -26,7 +26,7 @@ semgrep scan --config=auto --json -o semgrep-results.json
 Once your JSON report is successfully generated, pass it to the Python converter script. Use the `-i` flag to specify your input JSON file and the `-o` flag to define the desired name for your output HTML file. If you do not provide an output filename, the script will default to creating `semgrep_report.html` in your current directory.
 
 ```bash
-python semgrep_to_html.py -i semgrep-results.json -o interactive_report.html
+python sg_json2html.py -i semgrep-results.json -o interactive_report.html
 ```
 
 After the script finishes execution, simply locate the newly created `interactive_report.html` file on your filesystem and double-click it to open it in any modern web browser. From there, you can utilize the interactive dashboard to sort, filter, and review your codebase vulnerabilities.
